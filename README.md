@@ -24,3 +24,5 @@ If Pages is not enabled yet, open **Settings → Pages** and choose **GitHub Act
 - Test sign-up, confirmation, sign-in, password reset, logout, and chat with real email accounts.
 
 This repository is the web app, not an Android APK. Native Android/iOS packaging is a later phase.
+
+<!-- Deployment pipeline verification checkpoint -->
